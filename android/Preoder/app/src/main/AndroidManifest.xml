@@ -34,7 +34,7 @@
             android:value="@string/kakao_app_key" />
         <meta-data
             android:name="com.naver.maps.map.CLIENT_ID"
-            android:value="jj0t2wiiw7" />
+            android:value="YOUR_NAVER_MAP_CLIENT_ID" />
 
         <activity android:name=".MainActivity">
             <intent-filter>
@@ -53,7 +53,7 @@
                 <!-- Redirect URI: "kakao{NATIVE_APP_KEY}://oauth“ -->
                 <data
                     android:host="oauth"
-                    android:scheme="kakao091a3ed42ce23c70dd86f5de8b4a96cf" />
+                    android:scheme="kakaoYOUR_KAKAO_APP_KEY" />
             </intent-filter>
         </activity>
     </application>

@@ -17,8 +17,8 @@ import java.util.HashMap;
 import java.util.Map;
 
 public class URL_test extends Thread{
-    static public String clientId = "7k0MJ5PlUscGVH5x3Aiv"; //애플리케이션 클라이언트 아이디값"
-    static public String clientSecret = "cxng5Nn0Jc"; //애플리케이션 클라이언트 시크릿값"
+    static public String clientId = "YOUR_NAVER_SEARCH_CLIENT_ID"; //애플리케이션 클라이언트 아이디값"
+    static public String clientSecret = "YOUR_NAVER_SEARCH_CLIENT_SECRET"; //애플리케이션 클라이언트 시크릿값"
     static public String input_text;
 
     public void run(){
