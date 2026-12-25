@@ -26,8 +26,8 @@ public class MyAsyncTask extends AsyncTask<Void, Void, Void> {
     @Override
     protected Void doInBackground(Void... voids) {
         //https://developers.naver.com/apps/#/myapp 이사이트 값
-        String clientId = "7k0MJ5PlUscGVH5x3Aiv";//애플리케이션 클라이언트 아이디값";
-        String clientSecret = "cxng5Nn0Jc";//애플리케이션 클라이언트 시크릿값";
+        String clientId = "YOUR_NAVER_SEARCH_CLIENT_ID";//애플리케이션 클라이언트 아이디값";
+        String clientSecret = "YOUR_NAVER_SEARCH_CLIENT_SECRET";//애플리케이션 클라이언트 시크릿값";
         try {
             String text = URLEncoder.encode(this.input_txt, "UTF-8");
             String apiURL = "https://openapi.naver.com/v1/search/local.json?query="+ text +"&display=10"; // json 결과
